@@ -1,9 +1,9 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:1e3a8a,100:22d3ee&text=Miguel%20Rodr%C3%ADguez&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&height=220&color=0:7c3aed,50:db2777,100:f59e0b&text=Miguel%20Rodr%C3%ADguez&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Ingenier%C3%ADa%20de%20Software&descAlignY=62&descSize=20&animation=twinkling" alt="header"/>
  
-<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&multiline=true&width=900&height=90&lines=Estudiante+de+Ingenier%C3%ADa+de+Software;Backend+con+Java+%2F+Spring+Boot+%26+Python;Automatizaci%C3%B3n+con+n8n+%26+Make;APIs+REST+%E2%80%A2+Django+%E2%80%A2+PostgreSQL">
-  <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&multiline=true&width=900&height=90&lines=Estudiante+de+Ingenier%C3%ADa+de+Software;Backend+con+Java+%2F+Spring+Boot+%26+Python;Automatizaci%C3%B3n+con+n8n+%26+Make;APIs+REST+%E2%80%A2+Django+%E2%80%A2+PostgreSQL"/>
+<a href="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=F472B6&center=true&vCenter=true&multiline=true&width=900&height=90&lines=Estudiante+de+Ingenier%C3%ADa+de+Software;Backend+con+Java+%2F+Spring+Boot+%26+Python;Automatizaci%C3%B3n+con+n8n+%26+Make;APIs+REST+%E2%80%A2+Django+%E2%80%A2+PostgreSQL">
+  <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=F472B6&center=true&vCenter=true&multiline=true&width=900&height=90&lines=Estudiante+de+Ingenier%C3%ADa+de+Software;Backend+con+Java+%2F+Spring+Boot+%26+Python;Automatizaci%C3%B3n+con+n8n+%26+Make;APIs+REST+%E2%80%A2+Django+%E2%80%A2+PostgreSQL"/>
 </a>
  
 <br/>
@@ -12,9 +12,9 @@
  
 <br/>
  
-<a href="mailto:marodriguez_141@cue.edu.co"><img alt="Email" src="https://img.shields.io/badge/Email-Contactar-1e3a8a?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/miguel-angel-rodriguez-aranzazu-3656b635b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Perfil-2563eb?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://github.com/miguel2607"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-miguel2607-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="mailto:marodriguez_141@cue.edu.co"><img alt="Email" src="https://img.shields.io/badge/Email-Contactar-7c3aed?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/miguel-angel-rodriguez-aranzazu-3656b635b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Perfil-db2777?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/miguel2607"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-miguel2607-f59e0b?style=for-the-badge&logo=github&logoColor=white"></a>
  
 </div>
  
@@ -88,23 +88,16 @@ Investigación sobre fugas de datos confidenciales en sistemas de IA generativa,
  
 ---
  
-## Formación
- 
-- **Programa:** Ingeniería de Software · CUE (sexto semestre)
-- **Curso reciente:** Tendencias en Ingeniería de Software
- 
----
- 
 ## Actividad en GitHub
  
 <div align="center">
  
-<img src="https://github-readme-stats.vercel.app/api?username=miguel2607&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="Estadísticas de GitHub"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=miguel2607&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Lenguajes más usados"/>
+<img src="https://github-readme-stats.vercel.app/api?username=miguel2607&show_icons=true&theme=radical&hide_border=true" height="150" alt="Estadísticas de GitHub"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=miguel2607&layout=compact&theme=radical&hide_border=true" height="150" alt="Lenguajes más usados"/>
  
 <br/>
  
-<img src="https://streak-stats.demolab.com?user=miguel2607&theme=tokyonight&hide_border=true" height="150" alt="Racha de contribuciones"/>
+<img src="https://streak-stats.demolab.com?user=miguel2607&theme=radical&hide_border=true" height="150" alt="Racha de contribuciones"/>
  
 </div>
  
@@ -114,7 +107,7 @@ Investigación sobre fugas de datos confidenciales en sistemas de IA generativa,
  
 **Contacto:** marodriguez_141@cue.edu.co · [LinkedIn](https://www.linkedin.com/in/miguel-angel-rodriguez-aranzazu-3656b635b/)
  
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1e3a8a,100:22d3ee" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&height=120&section=footer&color=0:7c3aed,50:db2777,100:f59e0b&animation=twinkling" alt="footer"/>
  
 </div>
  
